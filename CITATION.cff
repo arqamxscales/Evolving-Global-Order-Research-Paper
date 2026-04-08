@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Evolving Global Order"
+message: "If you use this research paper, please cite it using the metadata from this file."
+authors:
+  - family-names: "Javed"
+    given-names: "Mohammad Arqam"
+version: "1.0.0"
+date-released: "2026-04-08"
+license: "MIT"
